@@ -6,7 +6,7 @@
     { "hdr": "7E1", "type": "transmission" }
   ],
   "commands": [
-{ "hdr": "746", "cmd": {"22": "1032"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2019], "from": 2022 },
+{ "hdr": "746", "cmd": {"22": "1032"}, "freq": 0.25, "dbgfilter": { "to": 2015, "years": [2018, 2019], "from": 2022 },
   "signals": [
     {"id": "WRX_STEER_ANGLE_746", "path": "Control", "fmt": { "len": 8, "max": 635, "min": -640, "mul": 5, "sign": true, "unit": "degrees" }, "name": "Steering wheel angle, v2"}
   ]},

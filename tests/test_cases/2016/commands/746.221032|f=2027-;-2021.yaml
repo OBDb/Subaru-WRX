@@ -1,4 +1,4 @@
-command_id: '746.221032'
+command_id: 746.221032|f=2027-;-2021
 test_cases:
 - expected_values:
     WRX_STEER_ANGLE_746: -5

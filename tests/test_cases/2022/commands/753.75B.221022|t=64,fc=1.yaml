@@ -7,6 +7,12 @@ test_cases:
     WRX_TP_RR: 34.6
   response: 75B076210228BACADA6
 - expected_values:
+    WRX_TP_FL: 30.6
+    WRX_TP_FR: 29.4
+    WRX_TP_RL: 29.6
+    WRX_TP_RR: 29.8
+  response: 75B0762102299939594
+- expected_values:
     WRX_TP_FL: 31
     WRX_TP_FR: 29.2
     WRX_TP_RL: 30

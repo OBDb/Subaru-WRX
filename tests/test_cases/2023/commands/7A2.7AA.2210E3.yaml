@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     WRX_CRUISE_VSS_T: 80
   response: 7AA046210E350
+- expected_values:
+    WRX_CRUISE_VSS_T: 88
+  response: 7AA046210E358
